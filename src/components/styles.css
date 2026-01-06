@@ -1,0 +1,12 @@
+*{
+    background-color: rgb(211, 99, 25);
+}
+
+.head{
+    display: flex;
+    gap: 20px;
+    top: 0%;
+    text-align: center;
+    font-size: 30px;
+    margin-top: 0;
+}
